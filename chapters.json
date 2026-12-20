@@ -1,0 +1,72 @@
+[
+  {
+    "file": "README.md",
+    "part": "Overview",
+    "title": "Communication Systems"
+  },
+  {
+    "file": "ch01.md",
+    "part": "Signals and noise",
+    "title": "1. How communication systems fit together"
+  },
+  {
+    "file": "ch02.md",
+    "part": "Signals and noise",
+    "title": "2. Fourier tools for communication signals"
+  },
+  {
+    "file": "ch03.md",
+    "part": "Signals and noise",
+    "title": "3. Sending information through carrier amplitude"
+  },
+  {
+    "file": "ch04.md",
+    "part": "Signals and noise",
+    "title": "4. Carrying messages in carrier angle"
+  },
+  {
+    "file": "ch05.md",
+    "part": "Signals and noise",
+    "title": "5. Random signals and noise"
+  },
+  {
+    "file": "ch06.md",
+    "part": "Signals and noise",
+    "title": "6. Noise in analog modulation"
+  },
+  {
+    "file": "ch07.md",
+    "part": "Digital links",
+    "title": "7. Representing continuous sources digitally"
+  },
+  {
+    "file": "ch08.md",
+    "part": "Digital links",
+    "title": "8. Baseband digital links"
+  },
+  {
+    "file": "ch09.md",
+    "part": "Digital links",
+    "title": "9. Digital transmission around a carrier"
+  },
+  {
+    "file": "ch10.md",
+    "part": "Digital links",
+    "title": "10. Information and reliable digital transmission"
+  },
+  {
+    "file": "appendix.md",
+    "part": "Companions",
+    "title": "Appendix · Using mathematical tables"
+  },
+  {
+    "file": "examples.md",
+    "part": "Companions",
+    "title": "Runnable examples"
+  },
+  {
+    "file": "REFERENCES.md",
+    "part": "Companions",
+    "title": "Edition and sources"
+  }
+]
